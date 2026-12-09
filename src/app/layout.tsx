@@ -24,6 +24,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://shitanshu-portfolio.vercel.app"),
   title: {
     default: "Shitanshu Chaurasiya — AI Systems & Full-Stack Engineer",
     template: "%s | Shitanshu Chaurasiya",
@@ -34,6 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
+    url: "https://shitanshu-portfolio.vercel.app",
     title: "Shitanshu Chaurasiya — AI Systems & Full-Stack Engineer",
     description:
       "BS Data Science at IIT Madras — production NLP models, hybrid RRF search engines, and 3D web platforms.",
@@ -51,7 +53,7 @@ export default function RootLayout({
       lang="en"
       className={`${spaceGrotesk.variable} ${inter.variable} ${ibmPlexMono.variable}`}
     >
-      <body className="antialiased selection:bg-[#d4af37] selection:text-[#0e0408]">
+      <body className="antialiased selection:bg-[var(--gold)] selection:text-[#060913]">
         {children}
       </body>
     </html>

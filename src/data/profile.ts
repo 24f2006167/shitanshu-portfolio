@@ -55,6 +55,7 @@ export const PROFILE = {
     github: "https://github.com/24f2006167",
     linkedin: "https://www.linkedin.com/in/shitanshu-chaurasiya-417009339/",
     huggingface: "https://huggingface.co/Shitanshu06",
+    website: "https://shitanshu-portfolio.vercel.app",
   },
   stats: [
     { label: "Public repos", numericValue: 30, decimals: 0, value: "30", unit: "repos" },
